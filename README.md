@@ -1,3 +1,7 @@
+Project status: Archived
+
+This project is no longer actively maintained. The source code and documentation remain available for educational and reference purposes.
+
 # CryptoBot — README
 
 This README documents the bot's current features and the latest additions:
